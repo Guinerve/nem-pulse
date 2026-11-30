@@ -15,16 +15,16 @@ I built it to try the "git scraping" pattern on grid data: the repository is the
 ## Latest
 
 <!-- PULSE:START -->
-_Updated for 2026-11-27 (NEM time)._
+_Updated for 2026-11-28 (NEM time)._
 
 | Region | Avg price | Renewables | Intensity | Negative price intervals |
 |---|---:|---:|---:|---:|
-| NSW1 | $104/MWh | 30% | 580 g/kWh | 0 |
-| QLD1 | $97/MWh | 29% | 621 g/kWh | 0 |
-| VIC1 | $132/MWh | 31% | 764 g/kWh | 0 |
-| SA1 | $139/MWh | 46% | 241 g/kWh | 0 |
-| TAS1 | $129/MWh | 100% | 0 g/kWh | 0 |
-| NEM | $112/MWh | 34% | 600 g/kWh | 0 |
+| NSW1 | $94/MWh | 31% | 583 g/kWh | 0 |
+| QLD1 | $83/MWh | 30% | 601 g/kWh | 1 |
+| VIC1 | $42/MWh | 43% | 644 g/kWh | 93 |
+| SA1 | $59/MWh | 81% | 77 g/kWh | 107 |
+| TAS1 | $45/MWh | 100% | 0 g/kWh | 68 |
+| NEM | $76/MWh | 40% | 550 g/kWh | 0 |
 
 ### Recent records
 
