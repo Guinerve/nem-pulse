@@ -15,29 +15,29 @@ I built it to try the "git scraping" pattern on grid data: the repository is the
 ## Latest
 
 <!-- PULSE:START -->
-_Updated for 2026-11-29 (NEM time)._
+_Updated for 2026-12-01 (NEM time)._
 
 | Region | Avg price | Renewables | Intensity | Negative price intervals |
 |---|---:|---:|---:|---:|
-| NSW1 | $90/MWh | 40% | 496 g/kWh | 0 |
-| QLD1 | $95/MWh | 23% | 665 g/kWh | 0 |
-| VIC1 | -$4/MWh | 49% | 598 g/kWh | 150 |
-| SA1 | $22/MWh | 91% | 36 g/kWh | 136 |
-| TAS1 | -$4/MWh | 100% | 0 g/kWh | 158 |
-| NEM | $64/MWh | 42% | 531 g/kWh | 1 |
+| NSW1 | $68/MWh | 37% | 518 g/kWh | 33 |
+| QLD1 | $52/MWh | 38% | 526 g/kWh | 77 |
+| VIC1 | $47/MWh | 37% | 707 g/kWh | 89 |
+| SA1 | $47/MWh | 58% | 150 g/kWh | 139 |
+| TAS1 | $44/MWh | 100% | 1 g/kWh | 83 |
+| NEM | $57/MWh | 41% | 529 g/kWh | 54 |
 
 ### Recent records
 
+- **2026-12-01** QLD1: lowest emissions intensity (526.3 g/kWh, previous best 547.9 g/kWh)
+- **2026-12-01** QLD1: highest renewable share (37.8%, previous best 35.6%)
+- **2026-12-01** VIC1: highest solar share (13.7%, previous best 13.1%)
+- **2026-11-30** NEM: highest solar share (18.2%, previous best 17.0%)
+- **2026-11-30** SA1: highest solar share (18.3%, previous best 15.3%)
 - **2026-11-26** QLD1: lowest emissions intensity (547.9 g/kWh, previous best 548.2 g/kWh)
 - **2026-11-25** VIC1: highest solar share (13.1%, previous best 13.0%)
 - **2026-11-23** NEM: lowest emissions intensity (502.3 g/kWh, previous best 510.7 g/kWh)
 - **2026-11-23** NEM: highest renewable share (43.8%, previous best 43.5%)
 - **2026-11-23** NEM: highest wind share (27.2%, previous best 26.7%)
-- **2026-11-23** NSW1: highest daily peak demand (10,065.1 MW, previous best 9,989.7 MW)
-- **2026-11-23** QLD1: highest solar share (20.7%, previous best 20.5%)
-- **2026-11-23** TAS1: highest wind share (61.3%, previous best 53.7%)
-- **2026-11-22** NEM: highest renewable share (43.5%, previous best 43.1%)
-- **2026-11-22** NSW1: highest daily peak demand (9,989.7 MW, previous best 9,920.9 MW)
 <!-- PULSE:END -->
 
 The AEMO daily archive is about two days behind the grid, so the newest day here is two days old. I found this when the first scheduled run asked for "yesterday" and got a 404.

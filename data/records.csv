@@ -112,3 +112,8 @@ date,region,metric,label,value,previous,kind
 2026-11-23,TAS1,wind_share,Highest wind share,0.6131,0.5372,max
 2026-11-25,VIC1,solar_share,Highest solar share,0.1313,0.1297,max
 2026-11-26,QLD1,intensity_g_per_kwh,Lowest emissions intensity,547.9,548.2,min
+2026-11-30,NEM,solar_share,Highest solar share,0.1817,0.1704,max
+2026-11-30,SA1,solar_share,Highest solar share,0.183,0.1529,max
+2026-12-01,QLD1,renewable_share,Highest renewable share,0.378,0.3564,max
+2026-12-01,QLD1,intensity_g_per_kwh,Lowest emissions intensity,526.3,547.9,min
+2026-12-01,VIC1,solar_share,Highest solar share,0.1369,0.1313,max
