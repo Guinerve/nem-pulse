@@ -121,3 +121,5 @@ date,region,metric,label,value,previous,kind
 2026-12-02,NEM,max_demand_mw,Highest daily peak demand,27861.4,26409.2,max
 2026-12-02,NSW1,max_demand_mw,Highest daily peak demand,10659.2,10065.1,max
 2026-12-02,SA1,max_demand_mw,Highest daily peak demand,1945.2,1802.3,max
+2026-12-03,NEM,max_demand_mw,Highest daily peak demand,29369.2,27861.4,max
+2026-12-03,NSW1,max_demand_mw,Highest daily peak demand,12266.1,10659.2,max
