@@ -15,29 +15,29 @@ I built it to try the "git scraping" pattern on grid data: the repository is the
 ## Latest
 
 <!-- PULSE:START -->
-_Updated for 2026-12-03 (NEM time)._
+_Updated for 2026-12-04 (NEM time)._
 
 | Region | Avg price | Renewables | Intensity | Negative price intervals |
 |---|---:|---:|---:|---:|
-| NSW1 | $169/MWh | 36% | 521 g/kWh | 0 |
-| QLD1 | $106/MWh | 29% | 584 g/kWh | 11 |
-| VIC1 | $102/MWh | 44% | 626 g/kWh | 106 |
-| SA1 | $90/MWh | 51% | 198 g/kWh | 126 |
-| TAS1 | $91/MWh | 97% | 16 g/kWh | 100 |
-| NEM | $133/MWh | 39% | 530 g/kWh | 0 |
+| NSW1 | $83/MWh | 30% | 569 g/kWh | 30 |
+| QLD1 | $66/MWh | 29% | 581 g/kWh | 63 |
+| VIC1 | $45/MWh | 49% | 579 g/kWh | 119 |
+| SA1 | $139/MWh | 62% | 165 g/kWh | 67 |
+| TAS1 | $42/MWh | 99% | 3 g/kWh | 107 |
+| NEM | $74/MWh | 39% | 533 g/kWh | 31 |
 
 ### Recent records
 
+- **2026-12-04** NEM: lowest price (-434.4 $/MWh, previous best -71.6 $/MWh)
+- **2026-12-04** NSW1: highest daily peak demand (12,999.9 MW, previous best 12,266.1 MW)
+- **2026-12-04** NSW1: lowest price (-1,000.0 $/MWh, previous best -23.5 $/MWh)
+- **2026-12-04** SA1: highest price (8,000.0 $/MWh, previous best 3,290.0 $/MWh)
 - **2026-12-03** NEM: highest daily peak demand (29,369.2 MW, previous best 27,861.4 MW)
 - **2026-12-03** NSW1: highest daily peak demand (12,266.1 MW, previous best 10,659.2 MW)
 - **2026-12-02** NEM: lowest emissions intensity (501.6 g/kWh, previous best 502.3 g/kWh)
 - **2026-12-02** NEM: highest daily peak demand (27,861.4 MW, previous best 26,409.2 MW)
 - **2026-12-02** NSW1: highest daily peak demand (10,659.2 MW, previous best 10,065.1 MW)
 - **2026-12-02** SA1: highest daily peak demand (1,945.2 MW, previous best 1,802.3 MW)
-- **2026-12-01** QLD1: lowest emissions intensity (526.3 g/kWh, previous best 547.9 g/kWh)
-- **2026-12-01** QLD1: highest renewable share (37.8%, previous best 35.6%)
-- **2026-12-01** VIC1: highest solar share (13.7%, previous best 13.1%)
-- **2026-11-30** NEM: highest solar share (18.2%, previous best 17.0%)
 <!-- PULSE:END -->
 
 The AEMO daily archive is about two days behind the grid, so the newest day here is two days old. I found this when the first scheduled run asked for "yesterday" and got a 404.
