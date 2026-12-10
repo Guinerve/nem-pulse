@@ -133,3 +133,9 @@ date,region,metric,label,value,previous,kind
 2026-12-06,SA1,max_demand_mw,Highest daily peak demand,2008.3,1945.2,max
 2026-12-07,QLD1,max_demand_mw,Highest daily peak demand,9688.1,9361.0,max
 2026-12-07,TAS1,negative_intervals,Most intervals with a negative price,188.0,166.0,max
+2026-12-08,NEM,renewable_share,Highest renewable share,0.4485,0.438,max
+2026-12-08,NEM,solar_share,Highest solar share,0.1899,0.1848,max
+2026-12-08,NEM,intensity_g_per_kwh,Lowest emissions intensity,496.8,501.6,min
+2026-12-08,NSW1,solar_share,Highest solar share,0.2828,0.2683,max
+2026-12-08,QLD1,renewable_share,Highest renewable share,0.3973,0.378,max
+2026-12-08,QLD1,intensity_g_per_kwh,Lowest emissions intensity,507.0,526.3,min

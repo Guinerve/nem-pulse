@@ -15,29 +15,29 @@ I built it to try the "git scraping" pattern on grid data: the repository is the
 ## Latest
 
 <!-- PULSE:START -->
-_Updated for 2026-12-07 (NEM time)._
+_Updated for 2026-12-08 (NEM time)._
 
 | Region | Avg price | Renewables | Intensity | Negative price intervals |
 |---|---:|---:|---:|---:|
-| NSW1 | $111/MWh | 37% | 535 g/kWh | 0 |
-| QLD1 | $107/MWh | 30% | 574 g/kWh | 0 |
-| VIC1 | $4/MWh | 51% | 587 g/kWh | 194 |
-| SA1 | -$23/MWh | 86% | 54 g/kWh | 159 |
-| TAS1 | $5/MWh | 100% | 0 g/kWh | 188 |
-| NEM | $81/MWh | 44% | 509 g/kWh | 0 |
+| NSW1 | $57/MWh | 42% | 477 g/kWh | 49 |
+| QLD1 | $56/MWh | 40% | 507 g/kWh | 49 |
+| VIC1 | $43/MWh | 35% | 732 g/kWh | 89 |
+| SA1 | $42/MWh | 77% | 85 g/kWh | 125 |
+| TAS1 | $42/MWh | 100% | 0 g/kWh | 82 |
+| NEM | $52/MWh | 45% | 497 g/kWh | 73 |
 
 ### Recent records
 
+- **2026-12-08** NEM: lowest emissions intensity (496.8 g/kWh, previous best 501.6 g/kWh)
+- **2026-12-08** NEM: highest renewable share (44.9%, previous best 43.8%)
+- **2026-12-08** NEM: highest solar share (19.0%, previous best 18.5%)
+- **2026-12-08** NSW1: highest solar share (28.3%, previous best 26.8%)
+- **2026-12-08** QLD1: lowest emissions intensity (507.0 g/kWh, previous best 526.3 g/kWh)
+- **2026-12-08** QLD1: highest renewable share (39.7%, previous best 37.8%)
 - **2026-12-07** QLD1: highest daily peak demand (9,688.1 MW, previous best 9,361.0 MW)
 - **2026-12-07** TAS1: most intervals with a negative price (188 intervals, previous best 166 intervals)
 - **2026-12-06** NEM: highest daily peak demand (29,648.8 MW, previous best 29,369.2 MW)
 - **2026-12-06** SA1: highest daily peak demand (2,008.3 MW, previous best 1,945.2 MW)
-- **2026-12-05** NEM: highest solar share (18.5%, previous best 18.2%)
-- **2026-12-05** VIC1: highest solar share (15.2%, previous best 13.7%)
-- **2026-12-04** NEM: lowest price (-434.4 $/MWh, previous best -71.6 $/MWh)
-- **2026-12-04** NSW1: highest daily peak demand (12,999.9 MW, previous best 12,266.1 MW)
-- **2026-12-04** NSW1: lowest price (-1,000.0 $/MWh, previous best -23.5 $/MWh)
-- **2026-12-04** SA1: highest price (8,000.0 $/MWh, previous best 3,290.0 $/MWh)
 <!-- PULSE:END -->
 
 The AEMO daily archive is about two days behind the grid, so the newest day here is two days old. I found this when the first scheduled run asked for "yesterday" and got a 404.
