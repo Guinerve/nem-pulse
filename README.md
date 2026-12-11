@@ -15,19 +15,20 @@ I built it to try the "git scraping" pattern on grid data: the repository is the
 ## Latest
 
 <!-- PULSE:START -->
-_Updated for 2026-12-08 (NEM time)._
+_Updated for 2026-12-09 (NEM time)._
 
 | Region | Avg price | Renewables | Intensity | Negative price intervals |
 |---|---:|---:|---:|---:|
-| NSW1 | $57/MWh | 42% | 477 g/kWh | 49 |
-| QLD1 | $56/MWh | 40% | 507 g/kWh | 49 |
-| VIC1 | $43/MWh | 35% | 732 g/kWh | 89 |
-| SA1 | $42/MWh | 77% | 85 g/kWh | 125 |
-| TAS1 | $42/MWh | 100% | 0 g/kWh | 82 |
-| NEM | $52/MWh | 45% | 497 g/kWh | 73 |
+| NSW1 | $64/MWh | 42% | 462 g/kWh | 15 |
+| QLD1 | $74/MWh | 32% | 558 g/kWh | 1 |
+| VIC1 | -$4/MWh | 42% | 671 g/kWh | 147 |
+| SA1 | -$3/MWh | 78% | 88 g/kWh | 139 |
+| TAS1 | $26/MWh | 100% | 0 g/kWh | 49 |
+| NEM | $49/MWh | 43% | 502 g/kWh | 9 |
 
 ### Recent records
 
+- **2026-12-09** VIC1: lowest price (-892.6 $/MWh, previous best -365.2 $/MWh)
 - **2026-12-08** NEM: lowest emissions intensity (496.8 g/kWh, previous best 501.6 g/kWh)
 - **2026-12-08** NEM: highest renewable share (44.9%, previous best 43.8%)
 - **2026-12-08** NEM: highest solar share (19.0%, previous best 18.5%)
@@ -37,7 +38,6 @@ _Updated for 2026-12-08 (NEM time)._
 - **2026-12-07** QLD1: highest daily peak demand (9,688.1 MW, previous best 9,361.0 MW)
 - **2026-12-07** TAS1: most intervals with a negative price (188 intervals, previous best 166 intervals)
 - **2026-12-06** NEM: highest daily peak demand (29,648.8 MW, previous best 29,369.2 MW)
-- **2026-12-06** SA1: highest daily peak demand (2,008.3 MW, previous best 1,945.2 MW)
 <!-- PULSE:END -->
 
 The AEMO daily archive is about two days behind the grid, so the newest day here is two days old. I found this when the first scheduled run asked for "yesterday" and got a 404.

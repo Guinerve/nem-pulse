@@ -139,3 +139,4 @@ date,region,metric,label,value,previous,kind
 2026-12-08,NSW1,solar_share,Highest solar share,0.2828,0.2683,max
 2026-12-08,QLD1,renewable_share,Highest renewable share,0.3973,0.378,max
 2026-12-08,QLD1,intensity_g_per_kwh,Lowest emissions intensity,507.0,526.3,min
+2026-12-09,VIC1,min_price,Lowest price,-892.58,-365.23,min
