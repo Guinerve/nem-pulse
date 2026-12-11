@@ -5,6 +5,7 @@ A small public dataset of daily summaries for Australia's National Electricity M
 [![CI](https://github.com/Guinerve/nem-pulse/actions/workflows/ci.yml/badge.svg)](https://github.com/Guinerve/nem-pulse/actions/workflows/ci.yml)
 [![Daily NEM summary](https://github.com/Guinerve/nem-pulse/actions/workflows/daily.yml/badge.svg)](https://github.com/Guinerve/nem-pulse/actions/workflows/daily.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=australia-nem-renewables)
 
 ![Renewable share of generation per NEM region, one point per day](assets/renewables.png)
 
