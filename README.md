@@ -15,19 +15,22 @@ I built it to try the "git scraping" pattern on grid data: the repository is the
 ## Latest
 
 <!-- PULSE:START -->
-_Updated for 2026-12-11 (NEM time)._
+_Updated for 2026-12-12 (NEM time)._
 
 | Region | Avg price | Renewables | Intensity | Negative price intervals |
 |---|---:|---:|---:|---:|
-| NSW1 | $132/MWh | 36% | 527 g/kWh | 2 |
-| QLD1 | $136/MWh | 27% | 591 g/kWh | 2 |
-| VIC1 | $43/MWh | 21% | 882 g/kWh | 93 |
-| SA1 | $106/MWh | 57% | 171 g/kWh | 19 |
-| TAS1 | $48/MWh | 100% | 1 g/kWh | 78 |
-| NEM | $110/MWh | 34% | 585 g/kWh | 4 |
+| NSW1 | $160/MWh | 32% | 564 g/kWh | 0 |
+| QLD1 | $161/MWh | 28% | 596 g/kWh | 0 |
+| VIC1 | $120/MWh | 31% | 763 g/kWh | 51 |
+| SA1 | $211/MWh | 42% | 275 g/kWh | 43 |
+| TAS1 | $109/MWh | 99% | 7 g/kWh | 49 |
+| NEM | $153/MWh | 34% | 578 g/kWh | 0 |
 
 ### Recent records
 
+- **2026-12-12** NEM: highest daily peak demand (30,341.7 MW, previous best 29,648.8 MW)
+- **2026-12-12** SA1: highest daily peak demand (2,261.6 MW, previous best 2,008.3 MW)
+- **2026-12-12** VIC1: highest daily peak demand (7,695.8 MW, previous best 7,367.2 MW)
 - **2026-12-11** QLD1: highest daily peak demand (9,908.5 MW, previous best 9,688.1 MW)
 - **2026-12-09** VIC1: lowest price (-892.6 $/MWh, previous best -365.2 $/MWh)
 - **2026-12-08** NEM: lowest emissions intensity (496.8 g/kWh, previous best 501.6 g/kWh)
@@ -35,9 +38,6 @@ _Updated for 2026-12-11 (NEM time)._
 - **2026-12-08** NEM: highest solar share (19.0%, previous best 18.5%)
 - **2026-12-08** NSW1: highest solar share (28.3%, previous best 26.8%)
 - **2026-12-08** QLD1: lowest emissions intensity (507.0 g/kWh, previous best 526.3 g/kWh)
-- **2026-12-08** QLD1: highest renewable share (39.7%, previous best 37.8%)
-- **2026-12-07** QLD1: highest daily peak demand (9,688.1 MW, previous best 9,361.0 MW)
-- **2026-12-07** TAS1: most intervals with a negative price (188 intervals, previous best 166 intervals)
 <!-- PULSE:END -->
 
 The AEMO daily archive is about two days behind the grid, so the newest day here is two days old. I found this when the first scheduled run asked for "yesterday" and got a 404.

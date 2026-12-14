@@ -141,3 +141,6 @@ date,region,metric,label,value,previous,kind
 2026-12-08,QLD1,intensity_g_per_kwh,Lowest emissions intensity,507.0,526.3,min
 2026-12-09,VIC1,min_price,Lowest price,-892.58,-365.23,min
 2026-12-11,QLD1,max_demand_mw,Highest daily peak demand,9908.5,9688.1,max
+2026-12-12,NEM,max_demand_mw,Highest daily peak demand,30341.7,29648.8,max
+2026-12-12,SA1,max_demand_mw,Highest daily peak demand,2261.6,2008.3,max
+2026-12-12,VIC1,max_demand_mw,Highest daily peak demand,7695.8,7367.2,max
