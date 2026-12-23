@@ -148,3 +148,5 @@ date,region,metric,label,value,previous,kind
 2026-12-15,SA1,max_price,Highest price,23200.0,8000.0,max
 2026-12-16,SA1,max_demand_mw,Highest daily peak demand,2648.9,2261.6,max
 2026-12-20,NSW1,solar_share,Highest solar share,0.3003,0.2828,max
+2026-12-21,SA1,max_demand_mw,Highest daily peak demand,2885.3,2648.9,max
+2026-12-21,VIC1,max_demand_mw,Highest daily peak demand,9412.5,7695.8,max
